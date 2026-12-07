@@ -1,7 +1,7 @@
 {
     "generation": "u2022",
     "platform": "StandAlone",
-    "version": "2.0.0.27",
+    "version": "2.0.0.52",
     "bundles": [
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^audios^1.kb",
@@ -7401,9 +7401,9 @@
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_battle.kb",
-            "hash": "77b3a17d5dfc721ffc8aee5cfae0ab0d",
-            "crc": 4097322571,
-            "size": 6693415,
+            "hash": "48072d43a4e43fab9468314346a18d6f",
+            "crc": 325556370,
+            "size": 6693385,
             "dependencies": []
         },
         {
@@ -8888,6 +8888,20 @@
             "hash": "4b4efa7ae723f159eed2320a99109c0d",
             "crc": 2400675641,
             "size": 68555,
+            "dependencies": []
+        },
+        {
+            "name": "fqzs/assets^legend^fqzs^asset^gameres^codexfqzs^sprites^res^chip-selection-frame.kb",
+            "hash": "6d722135f86e2456b4f9c17160a4e79f",
+            "crc": 799185405,
+            "size": 29943,
+            "dependencies": []
+        },
+        {
+            "name": "fqzs/assets^legend^fqzs^asset^gameres^codexfqzs^sprites^res^chip-selection-marker.kb",
+            "hash": "663430364aa8969b160b617622e167a4",
+            "crc": 2286847698,
+            "size": 2514,
             "dependencies": []
         },
         {

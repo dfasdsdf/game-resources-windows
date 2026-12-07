@@ -12,7 +12,6 @@
   <FindAccountNotice value = "" />  <!-- 公告 -->
   <Logon ip="45.139.226.164" port = "8300" />
   <LogonVerChk ip = "45.139.226.164" port = "8300" />
-  <AbDownloadUrl value="https://ab.yinsha719.com/" /> <!-- ab  包下载地址 http://192.168.1.66:83 60.169.3.115 -->
   <VerifyCode_GETTIME_URL value = "http://192.168.1.66:81/WS/MobileInterface.ashx?action=getTime" /> <!-- 验证码链接 -->
   <VerifyCode_PHONE_VALIDATE_URL value = "www.VerifyCode_PHONE_VALIDATE_URL.com" /><!-- 手机号验证码 -->
   <Interface_URL value = "http://192.168.1.66:81/WS/MobileInterface.ashx" /> 
